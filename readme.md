@@ -16,6 +16,25 @@
 
 **Enjoy!**
 
+## Zed editor
+
+A [Zed](https://zed.dev) port of the theme is generated from the same color
+palette that drives the VSCode theme.
+
+Generate it with:
+
+```sh
+yarn build:zed
+```
+
+This writes `themes/dark-party-zed.json` (Zed theme schema `v0.2.0`). To install
+it for personal use, copy it into your Zed themes directory and pick **Dark
+Party** from the theme selector:
+
+```sh
+cp themes/dark-party-zed.json ~/.config/zed/themes/dark-party.json
+```
+
 ## Hacking to the Gate~! 🧑‍💻🎶
 
 [MIT License](./license) © Latif Sulistyo

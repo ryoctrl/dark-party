@@ -46,6 +46,7 @@
     "cm": "cz",
     "check": "ts-node ./scripts/check-available-theme-colors.ts",
     "build": "ts-node ./scripts/generate-themes.ts && prettier --write --ignore-unknown themes/*",
+    "build:zed": "ts-node ./scripts/generate-zed-theme.ts && prettier --write --ignore-unknown themes/dark-party-zed.json",
     "lint": "eslint --ext .js,.jsx,.ts,.tsx .",
     "format": "prettier --check .",
     "semantic-release": "semantic-release",
